@@ -5,15 +5,20 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 const SITE = 'https://tapiira.goatcounter.com/api/v0';
 const DESDE = '2026-12-18';
 const TOKEN = process.env.GOATCOUNTER_TOKEN;
-if (!TOKEN) { console.error('Falta o segredo GOATCOUNTER_TOKEN.'); process.exit(1); }
+if (!TOKEN) { console.log('::error::Falta o segredo GOATCOUNTER_TOKEN.'); process.exit(1); }
 
 const espera = ms => new Promise(r => setTimeout(r, ms));
+// o fim do período vai até a próxima hora cheia (a API trabalha com horas inteiras)
+const fim = new Date(Math.ceil(Date.now() / 36e5) * 36e5).toISOString().replace('.000Z', 'Z');
+const PERIODOS = [{ start: DESDE + 'T00:00:00Z', end: fim }, { start: DESDE }, {}];
+let periodo = 0;
 async function api(caminho, params = {}) {
-  const q = new URLSearchParams({ start: DESDE + 'T00:00:00Z', end: new Date().toISOString(), ...params });
-  for (let t = 0; t < 4; t++) {
-    const r = await fetch(`${SITE}${caminho}?${q}`, { headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' } });
+  for (let t = 0; t < 6; t++) {
+    const q = new URLSearchParams({ ...PERIODOS[periodo], ...params });
+    const r = await fetch(`${SITE}${caminho}?${q}`, { headers: { Authorization: `Bearer ${TOKEN.trim()}`, 'Content-Type': 'application/json' } });
     if (r.status === 429) { await espera(2000 * (t + 1)); continue; }
-    if (!r.ok) throw new Error(`${caminho}: HTTP ${r.status} ${await r.text()}`);
+    if (r.status === 400 && periodo < PERIODOS.length - 1) { console.log(`${caminho}: HTTP 400 ${await r.text()} — tentando outro formato de período`); periodo++; continue; }
+    if (!r.ok) throw new Error(`${caminho}: HTTP ${r.status} ${(await r.text()).slice(0, 300)}`);
     await espera(300); // limite de 4 pedidos por segundo
     return r.json();
   }
@@ -29,6 +34,9 @@ async function lista(caminho) {
   return itens;
 }
 
+// o erro vai para as anotações da execução, que aparecem sem precisar abrir o log
+process.on('unhandledRejection', e => { console.log(`::error::${String(e?.message || e).replace(/\r?\n/g, ' ')}`); process.exit(1); });
+if (!/^\S{10,}$/.test(TOKEN.trim())) { console.log('::error::A chave GOATCOUNTER_TOKEN parece vazia ou com espaços.'); process.exit(1); }
 const total = await api('/stats/total');
 const paises = [];
 for (const p of await lista('/stats/locations')) {
