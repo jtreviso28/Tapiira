@@ -11,12 +11,18 @@ O arquivo do app inclui os componentes abaixo, de outros autores. Cada um contin
 | SheetJS Community Edition | 0.18.5 | planilhas | Apache-2.0 |
 | D3 (Mike Bostock) | 7.8.5 | mapas e gráficos | ISC |
 | pdf-lib (Andrew Dillon) | 1.17.1 | divisão de revistas e livros em documentos | MIT |
+| Tesauro da UNESCO | — | vocabulário de temas (rótulos em português traduzidos pelo app) | CC BY-SA 3.0 IGO |
+| Rótulos em alemão do Wikidata | — | vocabulário de temas | CC0 1.0 |
 | Tesauro EuroVoc (Serviço das Publicações da União Europeia) | — | vocabulário de temas | reutilização livre (CC0 1.0), com indicação da fonte |
+| Classificação das áreas do conhecimento da OCDE (Manual de Frascati, 2015) | — | áreas do conhecimento | classificação de referência, usada com indicação da fonte |
 | GeoNames, via geonamescache | — | nomes de cidades | CC BY 4.0 |
 | Arquivos de localização do Citation Style Language | — | formatos de citação | CC BY-SA 3.0 |
 
 ## Atribuições de dados
 
+- **Tesauro da UNESCO**: https://vocabularies.unesco.org/thesaurus, licença Creative Commons Atribuição-CompartilhaIgual 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/). Os rótulos em português traduzidos pelo app são uma adaptação do tesauro e seguem a mesma licença.
+- **Wikidata**: rótulos em alemão de https://www.wikidata.org, sob CC0 1.0 (domínio público).
+- **OCDE**: Organisation for Economic Co-operation and Development. *Frascati Manual 2015: Guidelines for Collecting and Reporting Data on Research and Experimental Development*. Paris: OECD Publishing, 2015. DOI: 10.1787/9789264239012-en.
 - **EuroVoc**: tesauro multilíngue do Serviço das Publicações da União Europeia, https://op.europa.eu/web/eu-vocabularies/eurovoc. O Tapiira usa uma seleção de termos e as relações entre eles.
 - **GeoNames**: dados de https://www.geonames.org, licença Creative Commons Atribuição 4.0 (https://creativecommons.org/licenses/by/4.0/).
 - **Citation Style Language**: arquivos de localização, https://citationstyles.org e https://github.com/citation-style-language/locales, licença Creative Commons Atribuição-CompartilhaIgual 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
