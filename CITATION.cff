@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se usar o Tapiira em um trabalho, cite-o como software, com a versão usada."
+type: software
+title: "Tapiira: mapeamento de temas e áreas de influência em corpus textuais"
+version: "620"
+date-released: "2026-12-18"
+authors:
+  - family-names: "Trevisani"
+    given-names: "Juliano"
+    orcid: "https://orcid.org/0000-0003-2440-7158"
+    affiliation: "Universidade Federal de São Carlos (UFSCar), Programa de Pós-Graduação em Educação"
+license: AGPL-3.0-only
+repository-code: "https://github.com/jtreviso28/Tapiira"
+url: "https://jtreviso28.github.io/Tapiira/"
+abstract: >-
+  Aplicação web que lê PDFs de artigos, teses, dissertações, livros e revistas,
+  confere as referências, conta as citações e mapeia temas e áreas de influência
+  do corpus, com cada escolha registrada e editável. Funciona no navegador, sem
+  instalar, e os arquivos não saem do computador de quem usa.
+keywords:
+  - análise de citações
+  - referências bibliográficas
+  - cartografia discursiva
+  - corpus textual
+  - bibliometria
+  - educação
+  - citation analysis
