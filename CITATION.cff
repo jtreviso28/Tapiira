@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Se usar o Tapiira em um trabalho, cite-o como software, com a versão usada."
 type: software
-title: "Tapiira: mapeamento de temas e áreas de influência em corpus textuais"
+title: "Tapiira: software de mapeamento de temas e áreas de influência em corpus textuais"
 version: "1.0"
 doi: "10.5281/zenodo.25391241"
 date-released: "2026-12-18"
