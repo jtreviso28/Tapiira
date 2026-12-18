@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TWy5TO9ug6pV/FBJs04xltwrzafJlwg0xlFflsTtbps=' 'sha256-5NUDbJ6jofjQI//fVPGWVNYMpCe47e1f5+f61s8Ypx0=' 'sha256-VwClwl7b6ioNUXj+6bLvv3yxJsfxjELdg2EeAc7vSB4=' 'sha256-OGNbHIywgDUb5pjoWaXXkjPJko7ZjVYT31S39m9sC4M=' 'sha256-y9jCgGbpIY202Xp720I+pUF9bZtQzG4+DCRQO/psp8Y=' 'sha256-0QDWfDKQqxTXGoojLeA83sjws2KTSub9Zwb8VMf0WUQ=' 'sha256-3eS7jXkFXGbdGSYdIUzUMomXGo+iI7HqTQN/VXorNcU=' blob: 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://gc.zgo.at https://giscus.app; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://giscus.app; img-src 'self' data: blob: https://*.goatcounter.com https://avatars.githubusercontent.com; font-src 'self' data:; connect-src 'self' blob: data: https://abacus.jasoncameron.dev https://api.github.com https://api.crossref.org https://api.datacite.org https://api.openalex.org https://*.goatcounter.com https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://cdn.jsdelivr.net/npm/@tesseract.js-data/; frame-src https://giscus.app; manifest-src 'self'; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TWy5TO9ug6pV/FBJs04xltwrzafJlwg0xlFflsTtbps=' 'sha256-5NUDbJ6jofjQI//fVPGWVNYMpCe47e1f5+f61s8Ypx0=' 'sha256-VwClwl7b6ioNUXj+6bLvv3yxJsfxjELdg2EeAc7vSB4=' 'sha256-OGNbHIywgDUb5pjoWaXXkjPJko7ZjVYT31S39m9sC4M=' 'sha256-y9jCgGbpIY202Xp720I+pUF9bZtQzG4+DCRQO/psp8Y=' 'sha256-0QDWfDKQqxTXGoojLeA83sjws2KTSub9Zwb8VMf0WUQ=' 'sha256-Z/xdv6eAbm8I3I6cVBZsk7GzpeI8royRFnZtvIAb1qE=' blob: 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://gc.zgo.at; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.goatcounter.com https://avatars.githubusercontent.com; font-src 'self' data:; connect-src 'self' blob: data: https://abacus.jasoncameron.dev https://api.github.com https://api.crossref.org https://api.datacite.org https://api.openalex.org https://*.goatcounter.com https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://cdn.jsdelivr.net/npm/@tesseract.js-data/; frame-src 'none'; manifest-src 'self'; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 
 
 
@@ -8824,7 +8824,8 @@ const TRADUCOES = [
   ["Projeto (CSL-JSON)",["Proyecto (CSL-JSON)","Project (CSL-JSON)","Projet (CSL-JSON)","Projekt (CSL-JSON)"]],
   ["Pág. física",["Pág. física","Physical p.","Page physique","Phys. S."]],
   ["Págs. citadas por pág.",["Págs. citadas por pág.","Cited pp. by page","Pages citées par page","Zit. S. pro Seite"]],
-  ["Quantas pessoas abriram o app e o que comentaram.",["Cuántas personas abrieron la app y qué comentaron.","How many people opened the app and what they commented.","Combien de personnes ont ouvert l’application et ce qu’elles ont commenté.","Wie viele Personen die App geöffnet und was sie kommentiert haben."]],
+  ["Quantas pessoas abriram o app e como falar com o autor.",["Cuántas personas abrieron la app y cómo contactar al autor.","How many people opened the app and how to reach the author.","Combien de personnes ont ouvert l’application et comment joindre l’auteur.","Wie viele Personen die App geöffnet haben und wie man den Autor erreicht."]],
+  ["Sugestões, dúvidas ou erros encontrados? Escreva para o e-mail abaixo.",["¿Sugerencias, dudas o errores encontrados? Escriba al correo de abajo.","Suggestions, questions or bugs? Write to the email below.","Suggestions, questions ou erreurs trouvées ? Écrivez à l’adresse ci-dessous.","Vorschläge, Fragen oder gefundene Fehler? Schreiben Sie an die E-Mail-Adresse unten."]],
   ["Rastro (xlsx)",["Rastro (xlsx)","Trail (xlsx)","Trace (xlsx)","Protokoll (xlsx)"]],
   ["Revisada",["Revisada","Reviewed","Révisée","Geprüft"]],
   ["Software bibliométrico",["Software bibliométrico","Bibliometric software","Logiciel bibliométrique","Bibliometrie-Software"]],
@@ -11849,19 +11850,12 @@ Object.defineProperty(window, 'MANUAL_PDF_B64', {
 });
 const EXTERNO = {
   repo: '',
-  /* 583: só para domínio próprio: 'usuario/repositorio' do GitHub onde ficam os comentários */
+  /* 583: só para domínio próprio: 'usuario/repositorio' do GitHub do app (usado no contador) */
   goatcounter: '',
   /* código do site no GoatCounter, ex.: 'cartografia' para cartografia.goatcounter.com */
-  giscus: {
-    repo: '',
-    repoId: '',
-    category: '',
-    categoryId: ''
-  } /* valores copiados de giscus.app */
 };
 const emSite = () => /^https?:$/.test(location.protocol);
 const gcAtivo = () => emSite() && /^[a-z0-9-]+$/i.test(EXTERNO.goatcounter || '');
-const giscusAtivo = () => emSite() && ['repo', 'repoId', 'category', 'categoryId'].every(k => EXTERNO.giscus?.[k]);
 const CAPS = {
   db: null,
   user: null,
@@ -11872,12 +11866,21 @@ const comPrazoV = (p, ms = 10000) => Promise.race([p, new Promise((_, r) => setT
 R.visitantes = el => {
   el.innerHTML = `
   <header><h1>Visitantes</h1>
-  <p class="lede">Quantas pessoas abriram o app e o que comentaram.</p></header>
+  <p class="lede">Quantas pessoas abriram o app e como falar com o autor.</p></header>
   <section class="panel"><h2>Visitas</h2><div id="vis-box" class="small muted">Carregando…</div></section>
-  <section class="panel"><h2>Comentários</h2><div id="com-form"></div><div id="com-lista" class="small muted">Carregando…</div></section>`;
+  <section class="panel"><h2>Comentários</h2><p class="small" style="margin:0">Sugestões, dúvidas ou erros encontrados? Escreva para o e-mail abaixo.</p><p style="margin:6px 0 0" data-notr><a id="com-mail" href="#">contato.tapiira [arroba] gmail.com</a></p></section>`;
   bindCommon(el);
+  contatoEmail(el);
   carregarVisitantes(el);
 };
+/* o endereço só é montado quando a tela abre, para não ficar inteiro no arquivo à vista de robôs */
+function contatoEmail(el) {
+  const a = $('#com-mail', el);
+  if (!a) return;
+  const m = ['contato.tapiira', 'gmail.com'].join('@');
+  a.textContent = m;
+  a.href = 'mailto:' + m + '?subject=' + encodeURIComponent('Tapiira');
+}
 R.inicio = el => {
   const nRefs = S.refs.length;
   const cit = S.refs.filter(r => (num(r.frequencia_auditada) || 0) > 0).length;
@@ -18789,7 +18792,6 @@ registrarMigracao(() => {
 /* 583: no site publicado (GitHub Pages), as visitas vão para um contador público sem cadastro (Abacus) e os comentários
    ficam no próprio repositório do app, como issues. O repositório é lido do endereço; em domínio próprio, preencher EXTERNO.repo */
 const ABACUS = 'https://abacus.jasoncameron.dev/';
-const MARCA583 = '[Comentário]';
 const guarda583 = (onde, k, v) => {
   try {
     const s = window[onde];
@@ -62838,31 +62840,6 @@ async function combinarComGrobid(nome, r) {
   });
 }
 
-function comentariosExternos(cf) {
-  if (!giscusAtivo()) return false;
-  const g = EXTERNO.giscus;
-  cf.innerHTML = '<p class="small muted" style="margin:0 0 10px">Para comentar, entre com uma conta do GitHub. Os comentários ficam públicos.</p>';
-  const sc = document.createElement('script');
-  sc.src = 'https://giscus.app/client.js';
-  sc.async = true;
-  sc.crossOrigin = 'anonymous';
-  Object.entries({
-    repo: g.repo,
-    repoId: g.repoId,
-    category: g.category,
-    categoryId: g.categoryId,
-    mapping: 'pathname',
-    strict: '0',
-    reactionsEnabled: '1',
-    emitMetadata: '0',
-    inputPosition: 'top',
-    theme: 'light',
-    lang: 'pt'
-  }).forEach(([k, v]) => sc.dataset[k] = v);
-  cf.appendChild(sc);
-  return true;
-}
-
 async function identificarPelaInternet(rows, onProg) {
   let ok = 0,
     nada = 0,
@@ -82507,25 +82484,13 @@ async function carregarVisitantes(el) {
     db,
     user
   } = await capacidades();
-  const vb = $('#vis-box', el),
-    cf = $('#com-form', el),
-    cl = $('#com-lista', el);
+  const vb = $('#vis-box', el);
   if (!vb) return;
   if (!db || !user) {
-    const v = await visitasExternas(vb),
-      c = comentariosExternos(cf) || await comentarios(cf, cl); /* 583 */
+    const v = await visitasExternas(vb);
     if (!v) vb.textContent = 'As visitas são contadas no endereço publicado do app.';
-    if (!c) cl.textContent = 'Os comentários aparecem no endereço publicado do app.';else if (giscusAtivo()) cl.textContent = '';
     return;
   }
-  let id = null,
-    dono = false,
-    pode = null;
-  try {
-    id = await user.id();
-    dono = await user.isOwner();
-    pode = await user.can('data.write');
-  } catch (e) { anotarFalha(e); }
   try {
     const sn = await comPrazoV(db.collection('visitas').get());
     const ds = sn.docs.map(d => d.data() || {});
@@ -82537,70 +82502,6 @@ async function carregarVisitantes(el) {
     <p class="small muted" style="margin:6px 0 0">Conta quem abriu o app com permissão de uso (Contribuidor ou acima); quem só tem acesso de leitura não fica registrado. Cada pessoa conta uma vez por sessão do navegador. Só o número fica visível aqui.</p>`;
   } catch (e) {
     vb.textContent = 'Não foi possível ler as visitas agora.';
-  }
-  if (id && pode !== false) {
-    cf.innerHTML = `<label class="f">Seu comentário<textarea id="com-txt" maxlength="2000" placeholder="Sugestões, dúvidas, erros encontrados…" style="min-height:90px"></textarea></label><div class="row" style="margin:6px 0 12px"><button type="button" class="primary" id="com-env">Enviar comentário</button><span class="small muted">Os comentários ficam visíveis para quem abre o app, com o seu nome.</span></div>`;
-    $('#com-env', el).onclick = async () => {
-      const t = $('#com-txt', el).value.trim();
-      if (!t) return toast('Escreva o comentário antes de enviar.');
-      const b = $('#com-env', el);
-      b.disabled = true;
-      try {
-        const ref = db.doc('comentarios/' + id);
-        const sn = await comPrazoV(ref.get());
-        const itens = [...(sn.exists && sn.data()?.itens || [])];
-        itens.push({
-          texto: t.slice(0, 2000),
-          quando: new Date().toISOString()
-        });
-        await comPrazoV(ref.set({
-          itens: itens.slice(-50)
-        }));
-        toast('Comentário enviado.');
-        carregarVisitantes(el);
-      } catch (e) {
-        b.disabled = false;
-        toast('Não foi possível enviar o comentário: ' + (e?.code || e?.message || 'erro'));
-      }
-    };
-  } else cf.innerHTML = '<p class="small muted" style="margin:0 0 10px">Para comentar, é preciso ter permissão de uso (Contribuidor ou acima).</p>';
-  try {
-    const sn = await comPrazoV(db.collection('comentarios').get());
-    const L = [];
-    for (const d of sn.docs) for (const [k, c] of (d.data()?.itens || []).entries()) L.push({
-      uid: d.id,
-      k,
-      ...c
-    });
-    L.sort((x, y) => String(y.quando).localeCompare(String(x.quando)));
-    let P = {};
-    try {
-      P = (await user.profiles([...new Set(L.map(c => c.uid))])) || {};
-    } catch (e) { anotarFalha(e); }
-    cl.className = '';
-    cl.innerHTML = L.length ? L.map((c, i) => `<div class="panel" style="padding:10px 12px;gap:4px;margin-bottom:8px"><div class="row" style="justify-content:space-between"><strong class="small" data-nome="${i}"></strong><span class="small muted">${esc(new Date(c.quando).toLocaleString('pt-BR'))}${dono || c.uid === id ? ` <button type="button" class="sm ghost" data-com-apaga="${i}">Apagar</button>` : ''}</span></div><div data-texto="${i}" style="white-space:pre-wrap"></div></div>`).join('') : '<p class="small muted" style="margin:0">Nenhum comentário ainda.</p>';
-    L.forEach((c, i) => {
-      const n = cl.querySelector(`[data-nome="${i}"]`);
-      if (n) n.textContent = P[c.uid]?.name || (c.uid === id ? 'Você' : 'Visitante');
-      const t = cl.querySelector(`[data-texto="${i}"]`);
-      if (t) t.textContent = String(c.texto || '');
-    });
-    cl.querySelectorAll('[data-com-apaga]').forEach(b => b.onclick = async () => {
-      const c = L[+b.dataset.comApaga];
-      try {
-        const ref = db.doc('comentarios/' + c.uid);
-        const sn = await comPrazoV(ref.get());
-        const itens = [...(sn.exists && sn.data()?.itens || [])].filter(x => !(x.quando === c.quando && x.texto === c.texto));
-        await comPrazoV(itens.length ? ref.set({
-          itens
-        }) : ref.delete());
-        carregarVisitantes(el);
-      } catch (e) {
-        toast('Não foi possível apagar: ' + (e?.code || e?.message || 'erro'));
-      }
-    });
-  } catch (e) {
-    cl.textContent = 'Não foi possível ler os comentários agora.';
   }
 }
 
@@ -82644,54 +82545,6 @@ async function visitas(vb) {
   } catch (e) {
     vb.textContent = 'Não foi possível ler o contador de visitas agora.';
   }
-  return true;
-}
-
-async function issues(repos) {
-  for (const repo of repos) {
-    const g = guarda583('sessionStorage', 'tapiira-com-' + repo);
-    if (g) {
-      const c = JSON.parse(g);
-      if (Date.now() - c.q < 3e5) return c;
-    }
-    const r = await comPrazoV(fetch(`https://api.github.com/repos/${repo.split('/').map(encodeURIComponent).join('/')}/issues?state=open&per_page=100`, {headers: {Accept: 'application/vnd.github+json'}}));
-    if (r.status === 404) continue;
-    if (r.status === 410) return {repo, fechado: true, L: []};
-    if (!r.ok) throw new Error(r.status);
-    const L = (await r.json()).filter(i => !i.pull_request && String(i.title).startsWith(MARCA583)).map(i => ({u: i.user?.login || '', q: i.created_at, t: String(i.body || '').slice(0, 4000), n: i.comments || 0, h: i.html_url}));
-    const c = {repo, L, q: Date.now()};
-    guarda583('sessionStorage', 'tapiira-com-' + repo, JSON.stringify(c));
-    return c;
-  }
-  return null;
-}
-
-async function comentarios(cf, cl) {
-  const s = site583();
-  if (!s?.repos.length) return false;
-  let c;
-  try {
-    c = await issues(s.repos);
-  } catch (e) {
-    cl.textContent = 'Não foi possível ler os comentários agora.';
-    c = {repo: s.repos[0], L: null};
-  }
-  if (!c || c.fechado) {
-    cl.textContent = 'Os comentários ficam no repositório do app no GitHub, que precisa ser público e ter a opção Issues ligada.';
-    return true;
-  }
-  cf.innerHTML = `<label class="f">Seu comentário<textarea id="com-txt" maxlength="2000" placeholder="Sugestões, dúvidas, erros encontrados…" style="min-height:90px"></textarea></label><div class="row" style="margin:6px 0 12px"><button type="button" class="primary" id="com-env">Comentar no GitHub</button><span class="small muted">Abre o GitHub com o texto pronto para você publicar. É preciso ter uma conta gratuita, e o comentário fica público.</span></div>`;
-  cf.querySelector('#com-env').onclick = () => {
-    const t = cf.querySelector('#com-txt').value.trim();
-    if (!t) return toast('Escreva o comentário antes de enviar.');
-    for (const r of s.repos) try {
-      sessionStorage.removeItem('tapiira-com-' + r);
-    } catch (e) { anotarFalha(e); }
-    window.open(`https://github.com/${c.repo}/issues/new?title=${encodeURIComponent(MARCA583 + ' ' + t.replace(/\s+/g, ' ').slice(0, 60))}&body=${encodeURIComponent(t)}`, '_blank', 'noopener');
-  };
-  if (!c.L) return true;
-  cl.className = '';
-  cl.innerHTML = c.L.length ? c.L.map(x => `<div class="panel" data-notr style="padding:10px 12px;gap:4px;margin-bottom:8px"><div class="row" style="justify-content:space-between"><strong class="small">${esc(x.u)}</strong><span class="small muted">${esc(new Date(x.q).toLocaleString(document.documentElement.lang || 'pt-BR'))} · <a href="${esc(x.h)}" target="_blank" rel="noopener">${x.n ? `${fmt(x.n)} ${esc(tI('respostas'))}` : esc(tI('responder'))}</a></span></div><div class="small" style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(x.t)}</div></div>`).join('') : '<p class="small muted" style="margin:0">Nenhum comentário ainda.</p>';
   return true;
 }
 
