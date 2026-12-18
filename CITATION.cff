@@ -3,6 +3,7 @@ message: "Se usar o Tapiira em um trabalho, cite-o como software, com a versão 
 type: software
 title: "Tapiira: mapeamento de temas e áreas de influência em corpus textuais"
 version: "620"
+doi: "10.5281/zenodo.25391241"
 date-released: "2026-12-18"
 authors:
   - family-names: "Trevisani"
