@@ -12,7 +12,7 @@ Aplicação web que lê PDFs de artigos, teses, dissertações, livros e revista
 
 Se usar o Tapiira em um trabalho, cite-o como software, com a versão usada. O botão **"Cite this repository"**, no alto desta página, gera a referência em APA e BibTeX.
 
-TREVISANI, Juliano. **Tapiira**: mapeamento de temas e áreas de influência em corpus textuais. Versão 1.0. [S. l.], 2026. Aplicação web. DOI: 10.5281/zenodo.25391241. Disponível em: https://doi.org/10.5281/zenodo.25391241.
+TREVISANI, Juliano. **Tapiira**: software de mapeamento de temas e áreas de influência em corpus textuais. Versão 1.0. [S. l.], 2026. Aplicação web. DOI: 10.5281/zenodo.25391241. Disponível em: https://doi.org/10.5281/zenodo.25391241.
 
 
 ## Autor
