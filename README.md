@@ -1,5 +1,7 @@
 # Tapiira
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25391241.svg)](https://doi.org/10.5281/zenodo.25391241)
+
 **Software de mapeamento de temas e áreas de influência em corpus textuais.**
 
 Aplicação web que lê PDFs de artigos, teses, dissertações, livros e revistas, confere as referências, conta as citações e mapeia temas e áreas de influência do corpus, com cada escolha registrada e editável. Funciona no navegador, sem instalar, e os arquivos não saem do computador de quem usa.
@@ -10,11 +12,8 @@ Aplicação web que lê PDFs de artigos, teses, dissertações, livros e revista
 
 Se usar o Tapiira em um trabalho, cite-o como software, com a versão usada. O botão **"Cite this repository"**, no alto desta página, gera a referência em APA e BibTeX.
 
-TREVISANI, Juliano. **Tapiira**: mapeamento de temas e áreas de influência em corpus textuais. Versão 620. [S. l.], 2026. Aplicação web. Disponível em: https://jtreviso28.github.io/Tapiira/.
+TREVISANI, Juliano. **Tapiira**: mapeamento de temas e áreas de influência em corpus textuais. Versão 620. [S. l.], 2026. Aplicação web. DOI: 10.5281/zenodo.25391241. Disponível em: https://doi.org/10.5281/zenodo.25391241.
 
-<!-- Depois da primeira release no Zenodo, troque XXXXXXX pelo DOI "de todas as versões", acrescente "DOI: 10.5281/zenodo.XXXXXXX." à referência acima e descomente o selo:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
 
 ## Autor
 
