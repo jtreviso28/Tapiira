@@ -1,0 +1,36 @@
+# Uma vez por dia, grava em visitas.json os visitantes por país e região (GoatCounter).
+# A chave de leitura fica no segredo GOATCOUNTER_TOKEN e nunca vai para o site.
+# O GitHub pausa rotinas agendadas em repositórios sem atividade por 60 dias:
+# para religar, abra Actions → "Visitas por país e região" → Enable workflow.
+name: Visitas por país e região
+on:
+  schedule:
+    - cron: '17 8 * * *'   # 05:17 em Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: visitas
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Buscar números no GoatCounter
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: node .github/scripts/visitas.mjs
+      - name: Gravar visitas.json
+        run: |
+          if [ -n "$(git status --porcelain visitas.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add visitas.json
+            git commit -m "Visitas por país e região: atualização diária"
+            git push
+          fi

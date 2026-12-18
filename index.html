@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TWy5TO9ug6pV/FBJs04xltwrzafJlwg0xlFflsTtbps=' 'sha256-5NUDbJ6jofjQI//fVPGWVNYMpCe47e1f5+f61s8Ypx0=' 'sha256-VwClwl7b6ioNUXj+6bLvv3yxJsfxjELdg2EeAc7vSB4=' 'sha256-OGNbHIywgDUb5pjoWaXXkjPJko7ZjVYT31S39m9sC4M=' 'sha256-y9jCgGbpIY202Xp720I+pUF9bZtQzG4+DCRQO/psp8Y=' 'sha256-0QDWfDKQqxTXGoojLeA83sjws2KTSub9Zwb8VMf0WUQ=' 'sha256-3eS7jXkFXGbdGSYdIUzUMomXGo+iI7HqTQN/VXorNcU=' blob: 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://gc.zgo.at https://giscus.app; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://giscus.app; img-src 'self' data: blob: https://*.goatcounter.com https://avatars.githubusercontent.com; font-src 'self' data:; connect-src 'self' blob: data: https://abacus.jasoncameron.dev https://api.github.com https://api.crossref.org https://api.datacite.org https://api.openalex.org https://*.goatcounter.com https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://cdn.jsdelivr.net/npm/@tesseract.js-data/; frame-src https://giscus.app; manifest-src 'self'; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TWy5TO9ug6pV/FBJs04xltwrzafJlwg0xlFflsTtbps=' 'sha256-5NUDbJ6jofjQI//fVPGWVNYMpCe47e1f5+f61s8Ypx0=' 'sha256-VwClwl7b6ioNUXj+6bLvv3yxJsfxjELdg2EeAc7vSB4=' 'sha256-OGNbHIywgDUb5pjoWaXXkjPJko7ZjVYT31S39m9sC4M=' 'sha256-y9jCgGbpIY202Xp720I+pUF9bZtQzG4+DCRQO/psp8Y=' 'sha256-0QDWfDKQqxTXGoojLeA83sjws2KTSub9Zwb8VMf0WUQ=' 'sha256-D6ZOrHEzcuP843XVdzjXiQcYFoeGqxBVHDDZKYZ237E=' blob: 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://gc.zgo.at; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.goatcounter.com https://avatars.githubusercontent.com; font-src 'self' data:; connect-src 'self' blob: data: https://abacus.jasoncameron.dev https://api.github.com https://api.crossref.org https://api.datacite.org https://api.openalex.org https://*.goatcounter.com https://jtreviso28.github.io https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/ https://cdn.jsdelivr.net/npm/@tesseract.js-data/; frame-src 'none'; manifest-src 'self'; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 
 
 
@@ -8824,7 +8824,18 @@ const TRADUCOES = [
   ["Projeto (CSL-JSON)",["Proyecto (CSL-JSON)","Project (CSL-JSON)","Projet (CSL-JSON)","Projekt (CSL-JSON)"]],
   ["Pág. física",["Pág. física","Physical p.","Page physique","Phys. S."]],
   ["Págs. citadas por pág.",["Págs. citadas por pág.","Cited pp. by page","Pages citées par page","Zit. S. pro Seite"]],
-  ["Quantas pessoas abriram o app e o que comentaram.",["Cuántas personas abrieron la app y qué comentaron.","How many people opened the app and what they commented.","Combien de personnes ont ouvert l’application et ce qu’elles ont commenté.","Wie viele Personen die App geöffnet und was sie kommentiert haben."]],
+  ["Quantas pessoas abriram o app, de onde, e como falar com o autor.",["Cuántas personas abrieron la app, desde dónde y cómo contactar al autor.","How many people opened the app, from where, and how to reach the author.","Combien de personnes ont ouvert l’application, d’où, et comment joindre l’auteur.","Wie viele Personen die App geöffnet haben, von wo aus, und wie man den Autor erreicht."]],
+  ["Visitas por país e região",["Visitas por país y región","Visits by country and region","Visites par pays et région","Besuche nach Land und Region"]],
+  ["países alcançados",["países alcanzados","countries reached","pays atteints","erreichte Länder"]],
+  ["estados do Brasil",["estados de Brasil","Brazilian states","États du Brésil","brasilianische Bundesstaaten"]],
+  ["das visitas vêm do Brasil",["de las visitas vienen de Brasil","of visits come from Brazil","des visites viennent du Brésil","der Besuche kommen aus Brasilien"]],
+  ["outros estados",["otros estados","other states","autres États","andere Bundesstaaten"]],
+  ["outras regiões",["otras regiones","other regions","autres régions","andere Regionen"]],
+  ["outros países",["otros países","other countries","autres pays","andere Länder"]],
+  ["Os números aparecem depois da primeira atualização diária.",["Las cifras aparecen después de la primera actualización diaria.","The figures appear after the first daily update.","Les chiffres apparaissent après la première mise à jour quotidienne.","Die Zahlen erscheinen nach der ersten täglichen Aktualisierung."]],
+  ["A localização é aproximada: vem da conexão de internet de quem visita. O país costuma ser certo; o estado é uma estimativa. Os estados aparecem a partir de 5 visitas no país.",["La ubicación es aproximada: proviene de la conexión a internet de quien visita. El país suele ser correcto; el estado es una estimación. Los estados aparecen a partir de 5 visitas en el país.","Location is approximate: it comes from the visitor’s internet connection. The country is usually right; the state or region is an estimate. Regions appear once a country has 5 visits.","La localisation est approximative : elle vient de la connexion internet du visiteur. Le pays est généralement juste ; la région est une estimation. Les régions apparaissent à partir de 5 visites dans le pays.","Der Standort ist ungefähr: Er stammt von der Internetverbindung der Besucher. Das Land stimmt meist; die Region ist eine Schätzung. Regionen erscheinen ab 5 Besuchen im Land."]],
+  ["Atualizado uma vez por dia. Última atualização:",["Se actualiza una vez al día. Última actualización:","Updated once a day. Last update:","Mis à jour une fois par jour. Dernière mise à jour :","Einmal täglich aktualisiert. Letzte Aktualisierung:"]],
+  ["Sugestões, dúvidas ou erros encontrados? Escreva para o e-mail abaixo.",["¿Sugerencias, dudas o errores encontrados? Escriba al correo de abajo.","Suggestions, questions or bugs? Write to the email below.","Suggestions, questions ou erreurs trouvées ? Écrivez à l’adresse ci-dessous.","Vorschläge, Fragen oder gefundene Fehler? Schreiben Sie an die E-Mail-Adresse unten."]],
   ["Rastro (xlsx)",["Rastro (xlsx)","Trail (xlsx)","Trace (xlsx)","Protokoll (xlsx)"]],
   ["Revisada",["Revisada","Reviewed","Révisée","Geprüft"]],
   ["Software bibliométrico",["Software bibliométrico","Bibliometric software","Logiciel bibliométrique","Bibliometrie-Software"]],
@@ -11849,19 +11860,14 @@ Object.defineProperty(window, 'MANUAL_PDF_B64', {
 });
 const EXTERNO = {
   repo: '',
-  /* 583: só para domínio próprio: 'usuario/repositorio' do GitHub onde ficam os comentários */
-  goatcounter: '',
-  /* código do site no GoatCounter, ex.: 'cartografia' para cartografia.goatcounter.com */
-  giscus: {
-    repo: '',
-    repoId: '',
-    category: '',
-    categoryId: ''
-  } /* valores copiados de giscus.app */
+  /* 583: só para domínio próprio: 'usuario/repositorio' do GitHub do app (usado no contador) */
+  goatcounter: 'tapiira',
+  /* código do site no GoatCounter (tapiira.goatcounter.com); a contagem só acontece no site publicado */
+  painel: 'https://jtreviso28.github.io/Tapiira/visitas.json',
+  /* números por país e região, gravados uma vez por dia pela rotina .github/workflows/visitas.yml */
 };
 const emSite = () => /^https?:$/.test(location.protocol);
 const gcAtivo = () => emSite() && /^[a-z0-9-]+$/i.test(EXTERNO.goatcounter || '');
-const giscusAtivo = () => emSite() && ['repo', 'repoId', 'category', 'categoryId'].every(k => EXTERNO.giscus?.[k]);
 const CAPS = {
   db: null,
   user: null,
@@ -11872,12 +11878,22 @@ const comPrazoV = (p, ms = 10000) => Promise.race([p, new Promise((_, r) => setT
 R.visitantes = el => {
   el.innerHTML = `
   <header><h1>Visitantes</h1>
-  <p class="lede">Quantas pessoas abriram o app e o que comentaram.</p></header>
+  <p class="lede">Quantas pessoas abriram o app, de onde, e como falar com o autor.</p></header>
   <section class="panel"><h2>Visitas</h2><div id="vis-box" class="small muted">Carregando…</div></section>
-  <section class="panel"><h2>Comentários</h2><div id="com-form"></div><div id="com-lista" class="small muted">Carregando…</div></section>`;
+  <section class="panel" id="vis-reg-p" hidden><h2>Visitas por país e região</h2><div id="vis-reg"></div></section>
+  <section class="panel"><h2>Comentários</h2><p class="small" style="margin:0">Sugestões, dúvidas ou erros encontrados? Escreva para o e-mail abaixo.</p><p style="margin:6px 0 0" data-notr><a id="com-mail" href="#">contato.tapiira [arroba] gmail.com</a></p></section>`;
   bindCommon(el);
+  contatoEmail(el);
   carregarVisitantes(el);
 };
+/* o endereço só é montado quando a tela abre, para não ficar inteiro no arquivo à vista de robôs */
+function contatoEmail(el) {
+  const a = $('#com-mail', el);
+  if (!a) return;
+  const m = ['contato.tapiira', 'gmail.com'].join('@');
+  a.textContent = m;
+  a.href = 'mailto:' + m + '?subject=' + encodeURIComponent('Tapiira');
+}
 R.inicio = el => {
   const nRefs = S.refs.length;
   const cit = S.refs.filter(r => (num(r.frequencia_auditada) || 0) > 0).length;
@@ -18789,7 +18805,6 @@ registrarMigracao(() => {
 /* 583: no site publicado (GitHub Pages), as visitas vão para um contador público sem cadastro (Abacus) e os comentários
    ficam no próprio repositório do app, como issues. O repositório é lido do endereço; em domínio próprio, preencher EXTERNO.repo */
 const ABACUS = 'https://abacus.jasoncameron.dev/';
-const MARCA583 = '[Comentário]';
 const guarda583 = (onde, k, v) => {
   try {
     const s = window[onde];
@@ -62838,31 +62853,6 @@ async function combinarComGrobid(nome, r) {
   });
 }
 
-function comentariosExternos(cf) {
-  if (!giscusAtivo()) return false;
-  const g = EXTERNO.giscus;
-  cf.innerHTML = '<p class="small muted" style="margin:0 0 10px">Para comentar, entre com uma conta do GitHub. Os comentários ficam públicos.</p>';
-  const sc = document.createElement('script');
-  sc.src = 'https://giscus.app/client.js';
-  sc.async = true;
-  sc.crossOrigin = 'anonymous';
-  Object.entries({
-    repo: g.repo,
-    repoId: g.repoId,
-    category: g.category,
-    categoryId: g.categoryId,
-    mapping: 'pathname',
-    strict: '0',
-    reactionsEnabled: '1',
-    emitMetadata: '0',
-    inputPosition: 'top',
-    theme: 'light',
-    lang: 'pt'
-  }).forEach(([k, v]) => sc.dataset[k] = v);
-  cf.appendChild(sc);
-  return true;
-}
-
 async function identificarPelaInternet(rows, onProg) {
   let ok = 0,
     nada = 0,
@@ -82488,18 +82478,68 @@ function acabamento(nome) {
    ====================================================================== */
 
 async function visitasExternas(vb) {
-  if (!gcAtivo()) return visitas(vb); /* 583 */
+  if (gcAtivo()) contarVisitaExterna();
+  let j;
   try {
-    const r = await comPrazoV(fetch(`https://${EXTERNO.goatcounter}.goatcounter.com/counter/TOTAL.json`));
+    const r = await comPrazoV(fetch(EXTERNO.painel, {cache: 'no-cache'}));
     if (!r.ok) throw new Error(r.status);
-    const j = await r.json();
-    vb.className = '';
-    vb.innerHTML = `<div class="row" style="gap:26px">${j.count_unique != null ? `<div class="stat"><span class="n">${esc(String(j.count_unique))}</span><span class="l">visitantes</span></div>` : ''}<div class="stat"><span class="n">${esc(String(j.count))}</span><span class="l">visitas</span></div></div>
-    <p class="small muted" style="margin:6px 0 0">Contagem do GoatCounter, sem cookies e sem guardar dados pessoais.</p>`;
+    j = await r.json();
+    if (!Array.isArray(j?.paises)) throw new Error('formato');
   } catch (e) {
-    vb.textContent = 'Não foi possível ler o contador de visitas agora.';
+    if (!gcAtivo()) return visitas(vb); /* 583 */
+    vb.textContent = 'Os números aparecem depois da primeira atualização diária.';
+    return true;
   }
+  painelVisitas(vb, j);
   return true;
+}
+
+/* formatos A (países, com os estados dentro) e C (resumo) */
+function painelVisitas(vb, j) {
+  const n = x => Math.max(0, Math.round(Number(x) || 0));
+  const L = (typeof I18N !== 'undefined' && I18N.lang) || 'pt';
+  let dn = null;
+  try {
+    dn = new Intl.DisplayNames([{pt: 'pt-BR'}[L] || L], {type: 'region'});
+  } catch (e) { anotarFalha(e); }
+  const nomePais = c => {
+    try {
+      if (dn && /^[A-Z]{2}$/.test(c.cod || '')) return dn.of(c.cod);
+    } catch (e) { anotarFalha(e); }
+    return String(c.nome || c.cod || '?');
+  };
+  const P = j.paises.map(c => ({...c, n: n(c.n), regioes: (c.regioes || []).map(r => ({nome: String(r.nome || ''), n: n(r.n)})).filter(r => r.nome && r.n)})).filter(c => c.n).sort((a, b) => b.n - a.n);
+  const soma = P.reduce((t, c) => t + c.n, 0);
+  const tot = Math.max(n(j.visitantes), soma);
+  const br = P.find(c => c.cod === 'BR');
+  const pct = br && soma ? Math.round(br.n / soma * 100) : 0;
+  const stat = (v, l) => `<div class="stat"><span class="n">${esc(fmt(v))}</span><span class="l">${esc(l)}</span></div>`;
+  vb.className = '';
+  vb.innerHTML = `<div class="row" style="gap:26px;flex-wrap:wrap">${stat(tot, 'visitantes')}${stat(P.length, 'países alcançados')}${br ? stat(br.regioes.length, 'estados do Brasil') : ''}${br ? `<div class="stat"><span class="n">${esc(pct)}%</span><span class="l">das visitas vêm do Brasil</span></div>` : ''}</div>
+    <p class="small muted" style="margin:6px 0 0">Contagem do GoatCounter, sem cookies e sem guardar dados pessoais.</p>`;
+  const box = document.getElementById('vis-reg'),
+    sec = document.getElementById('vis-reg-p');
+  if (!box || !sec || !P.length) return;
+  const max = P[0].n;
+  const linha = (nome, v, sub) => `<div style="display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr) 44px;gap:10px;align-items:center;margin:3px 0"><span class="small${sub ? ' muted' : ''}" style="${sub ? 'padding-left:16px;' : ''}overflow:hidden;text-overflow:ellipsis;white-space:nowrap" data-notr>${esc(nome)}</span><span style="display:block;height:8px;border-radius:4px;background:var(--surface-2)"><span style="display:block;height:8px;border-radius:4px;width:${Math.max(2, Math.round(v / max * 100))}%;background:var(--accent);opacity:${sub ? 0.5 : 1}"></span></span><span class="small" style="text-align:right">${esc(fmt(v))}</span></div>`;
+  const outros = (rot, v, sub) => `<div style="display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr) 44px;gap:10px;align-items:center;margin:3px 0"><span class="small muted" style="padding-left:${sub ? 16 : 0}px">${esc(rot)}</span><span></span><span class="small muted" style="text-align:right">${esc(fmt(v))}</span></div>`;
+  const MAXP = 15,
+    MAXR = 10;
+  let h = '';
+  P.slice(0, MAXP).forEach(c => {
+    h += linha(nomePais(c), c.n);
+    const R = c.n >= 5 ? c.regioes.sort((a, b) => b.n - a.n) : [];
+    R.slice(0, MAXR).forEach(r => h += linha(r.nome, r.n, 1));
+    const resto = R.slice(MAXR).reduce((t, r) => t + r.n, 0);
+    if (resto) h += outros(c.cod === 'BR' ? 'outros estados' : 'outras regiões', resto, 1);
+  });
+  const restoP = P.slice(MAXP).reduce((t, c) => t + c.n, 0);
+  if (restoP) h += outros('outros países', restoP);
+  const dia = String(j.atualizado || '').slice(0, 10);
+  h += `<p class="small muted" style="margin:10px 0 0">A localização é aproximada: vem da conexão de internet de quem visita. O país costuma ser certo; o estado é uma estimativa. Os estados aparecem a partir de 5 visitas no país.</p>`;
+  if (dia) h += `<p class="small muted" style="margin:4px 0 0"><span>Atualizado uma vez por dia. Última atualização:</span> <span data-notr>${esc(new Date(dia + 'T12:00:00').toLocaleDateString(document.documentElement.lang || 'pt-BR'))}</span></p>`;
+  box.innerHTML = h;
+  sec.hidden = false;
 }
 
 async function carregarVisitantes(el) {
@@ -82507,25 +82547,13 @@ async function carregarVisitantes(el) {
     db,
     user
   } = await capacidades();
-  const vb = $('#vis-box', el),
-    cf = $('#com-form', el),
-    cl = $('#com-lista', el);
+  const vb = $('#vis-box', el);
   if (!vb) return;
   if (!db || !user) {
-    const v = await visitasExternas(vb),
-      c = comentariosExternos(cf) || await comentarios(cf, cl); /* 583 */
+    const v = await visitasExternas(vb);
     if (!v) vb.textContent = 'As visitas são contadas no endereço publicado do app.';
-    if (!c) cl.textContent = 'Os comentários aparecem no endereço publicado do app.';else if (giscusAtivo()) cl.textContent = '';
     return;
   }
-  let id = null,
-    dono = false,
-    pode = null;
-  try {
-    id = await user.id();
-    dono = await user.isOwner();
-    pode = await user.can('data.write');
-  } catch (e) { anotarFalha(e); }
   try {
     const sn = await comPrazoV(db.collection('visitas').get());
     const ds = sn.docs.map(d => d.data() || {});
@@ -82537,70 +82565,6 @@ async function carregarVisitantes(el) {
     <p class="small muted" style="margin:6px 0 0">Conta quem abriu o app com permissão de uso (Contribuidor ou acima); quem só tem acesso de leitura não fica registrado. Cada pessoa conta uma vez por sessão do navegador. Só o número fica visível aqui.</p>`;
   } catch (e) {
     vb.textContent = 'Não foi possível ler as visitas agora.';
-  }
-  if (id && pode !== false) {
-    cf.innerHTML = `<label class="f">Seu comentário<textarea id="com-txt" maxlength="2000" placeholder="Sugestões, dúvidas, erros encontrados…" style="min-height:90px"></textarea></label><div class="row" style="margin:6px 0 12px"><button type="button" class="primary" id="com-env">Enviar comentário</button><span class="small muted">Os comentários ficam visíveis para quem abre o app, com o seu nome.</span></div>`;
-    $('#com-env', el).onclick = async () => {
-      const t = $('#com-txt', el).value.trim();
-      if (!t) return toast('Escreva o comentário antes de enviar.');
-      const b = $('#com-env', el);
-      b.disabled = true;
-      try {
-        const ref = db.doc('comentarios/' + id);
-        const sn = await comPrazoV(ref.get());
-        const itens = [...(sn.exists && sn.data()?.itens || [])];
-        itens.push({
-          texto: t.slice(0, 2000),
-          quando: new Date().toISOString()
-        });
-        await comPrazoV(ref.set({
-          itens: itens.slice(-50)
-        }));
-        toast('Comentário enviado.');
-        carregarVisitantes(el);
-      } catch (e) {
-        b.disabled = false;
-        toast('Não foi possível enviar o comentário: ' + (e?.code || e?.message || 'erro'));
-      }
-    };
-  } else cf.innerHTML = '<p class="small muted" style="margin:0 0 10px">Para comentar, é preciso ter permissão de uso (Contribuidor ou acima).</p>';
-  try {
-    const sn = await comPrazoV(db.collection('comentarios').get());
-    const L = [];
-    for (const d of sn.docs) for (const [k, c] of (d.data()?.itens || []).entries()) L.push({
-      uid: d.id,
-      k,
-      ...c
-    });
-    L.sort((x, y) => String(y.quando).localeCompare(String(x.quando)));
-    let P = {};
-    try {
-      P = (await user.profiles([...new Set(L.map(c => c.uid))])) || {};
-    } catch (e) { anotarFalha(e); }
-    cl.className = '';
-    cl.innerHTML = L.length ? L.map((c, i) => `<div class="panel" style="padding:10px 12px;gap:4px;margin-bottom:8px"><div class="row" style="justify-content:space-between"><strong class="small" data-nome="${i}"></strong><span class="small muted">${esc(new Date(c.quando).toLocaleString('pt-BR'))}${dono || c.uid === id ? ` <button type="button" class="sm ghost" data-com-apaga="${i}">Apagar</button>` : ''}</span></div><div data-texto="${i}" style="white-space:pre-wrap"></div></div>`).join('') : '<p class="small muted" style="margin:0">Nenhum comentário ainda.</p>';
-    L.forEach((c, i) => {
-      const n = cl.querySelector(`[data-nome="${i}"]`);
-      if (n) n.textContent = P[c.uid]?.name || (c.uid === id ? 'Você' : 'Visitante');
-      const t = cl.querySelector(`[data-texto="${i}"]`);
-      if (t) t.textContent = String(c.texto || '');
-    });
-    cl.querySelectorAll('[data-com-apaga]').forEach(b => b.onclick = async () => {
-      const c = L[+b.dataset.comApaga];
-      try {
-        const ref = db.doc('comentarios/' + c.uid);
-        const sn = await comPrazoV(ref.get());
-        const itens = [...(sn.exists && sn.data()?.itens || [])].filter(x => !(x.quando === c.quando && x.texto === c.texto));
-        await comPrazoV(itens.length ? ref.set({
-          itens
-        }) : ref.delete());
-        carregarVisitantes(el);
-      } catch (e) {
-        toast('Não foi possível apagar: ' + (e?.code || e?.message || 'erro'));
-      }
-    });
-  } catch (e) {
-    cl.textContent = 'Não foi possível ler os comentários agora.';
   }
 }
 
@@ -82644,54 +82608,6 @@ async function visitas(vb) {
   } catch (e) {
     vb.textContent = 'Não foi possível ler o contador de visitas agora.';
   }
-  return true;
-}
-
-async function issues(repos) {
-  for (const repo of repos) {
-    const g = guarda583('sessionStorage', 'tapiira-com-' + repo);
-    if (g) {
-      const c = JSON.parse(g);
-      if (Date.now() - c.q < 3e5) return c;
-    }
-    const r = await comPrazoV(fetch(`https://api.github.com/repos/${repo.split('/').map(encodeURIComponent).join('/')}/issues?state=open&per_page=100`, {headers: {Accept: 'application/vnd.github+json'}}));
-    if (r.status === 404) continue;
-    if (r.status === 410) return {repo, fechado: true, L: []};
-    if (!r.ok) throw new Error(r.status);
-    const L = (await r.json()).filter(i => !i.pull_request && String(i.title).startsWith(MARCA583)).map(i => ({u: i.user?.login || '', q: i.created_at, t: String(i.body || '').slice(0, 4000), n: i.comments || 0, h: i.html_url}));
-    const c = {repo, L, q: Date.now()};
-    guarda583('sessionStorage', 'tapiira-com-' + repo, JSON.stringify(c));
-    return c;
-  }
-  return null;
-}
-
-async function comentarios(cf, cl) {
-  const s = site583();
-  if (!s?.repos.length) return false;
-  let c;
-  try {
-    c = await issues(s.repos);
-  } catch (e) {
-    cl.textContent = 'Não foi possível ler os comentários agora.';
-    c = {repo: s.repos[0], L: null};
-  }
-  if (!c || c.fechado) {
-    cl.textContent = 'Os comentários ficam no repositório do app no GitHub, que precisa ser público e ter a opção Issues ligada.';
-    return true;
-  }
-  cf.innerHTML = `<label class="f">Seu comentário<textarea id="com-txt" maxlength="2000" placeholder="Sugestões, dúvidas, erros encontrados…" style="min-height:90px"></textarea></label><div class="row" style="margin:6px 0 12px"><button type="button" class="primary" id="com-env">Comentar no GitHub</button><span class="small muted">Abre o GitHub com o texto pronto para você publicar. É preciso ter uma conta gratuita, e o comentário fica público.</span></div>`;
-  cf.querySelector('#com-env').onclick = () => {
-    const t = cf.querySelector('#com-txt').value.trim();
-    if (!t) return toast('Escreva o comentário antes de enviar.');
-    for (const r of s.repos) try {
-      sessionStorage.removeItem('tapiira-com-' + r);
-    } catch (e) { anotarFalha(e); }
-    window.open(`https://github.com/${c.repo}/issues/new?title=${encodeURIComponent(MARCA583 + ' ' + t.replace(/\s+/g, ' ').slice(0, 60))}&body=${encodeURIComponent(t)}`, '_blank', 'noopener');
-  };
-  if (!c.L) return true;
-  cl.className = '';
-  cl.innerHTML = c.L.length ? c.L.map(x => `<div class="panel" data-notr style="padding:10px 12px;gap:4px;margin-bottom:8px"><div class="row" style="justify-content:space-between"><strong class="small">${esc(x.u)}</strong><span class="small muted">${esc(new Date(x.q).toLocaleString(document.documentElement.lang || 'pt-BR'))} · <a href="${esc(x.h)}" target="_blank" rel="noopener">${x.n ? `${fmt(x.n)} ${esc(tI('respostas'))}` : esc(tI('responder'))}</a></span></div><div class="small" style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(x.t)}</div></div>`).join('') : '<p class="small muted" style="margin:0">Nenhum comentário ainda.</p>';
   return true;
 }
 
