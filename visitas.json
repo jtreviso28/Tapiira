@@ -1,6 +1,30 @@
 {
- "atualizado": "2026-12-18T17:41:04.481Z",
+ "atualizado": "2026-12-19T08:47:02.792Z",
  "desde": "2026-12-18",
- "visitantes": 0,
- "paises": []
+ "visitantes": 10,
+ "paises": [
+  {
+   "cod": "BR",
+   "nome": "Brazil",
+   "n": 10,
+   "regioes": [
+    {
+     "nome": "Santa Catarina",
+     "n": 5
+    },
+    {
+     "nome": "Sao Paulo",
+     "n": 3
+    },
+    {
+     "nome": "Parana",
+     "n": 1
+    },
+    {
+     "nome": "Rio de Janeiro",
+     "n": 1
+    }
+   ]
+  }
+ ]
 }
