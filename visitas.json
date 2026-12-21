@@ -1,30 +1,92 @@
 {
- "atualizado": "2026-12-19T08:47:02.792Z",
+ "atualizado": "2026-12-21T18:57:56.903Z",
+ "conferido": "2026-12-21T18:57:56.903Z",
  "desde": "2026-12-18",
- "visitantes": 10,
+ "visitantes": 89,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 10,
+   "n": 86,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 5
+     "n": 28
     },
     {
      "nome": "Sao Paulo",
-     "n": 3
+     "n": 18
     },
     {
-     "nome": "Parana",
-     "n": 1
+     "nome": "Mato Grosso",
+     "n": 10
     },
     {
      "nome": "Rio de Janeiro",
+     "n": 8
+    },
+    {
+     "nome": "Minas Gerais",
+     "n": 4
+    },
+    {
+     "nome": "Parana",
+     "n": 3
+    },
+    {
+     "nome": "Rio Grande do Norte",
+     "n": 3
+    },
+    {
+     "nome": "Ceara",
+     "n": 2
+    },
+    {
+     "nome": "Goias",
+     "n": 2
+    },
+    {
+     "nome": "Bahia",
+     "n": 1
+    },
+    {
+     "nome": "Espirito Santo",
+     "n": 1
+    },
+    {
+     "nome": "Paraíba",
+     "n": 1
+    },
+    {
+     "nome": "Pernambuco",
+     "n": 1
+    },
+    {
+     "nome": "Rio Grande do Sul",
      "n": 1
     }
    ]
+  },
+  {
+   "cod": "PT",
+   "nome": "Portugal",
+   "n": 2,
+   "regioes": [
+    {
+     "nome": "District of Setúbal",
+     "n": 1
+    },
+    {
+     "nome": "Porto",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "RO",
+   "nome": "Romania",
+   "n": 1,
+   "regioes": []
   }
  ]
 }
