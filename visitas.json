@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-22T19:00:16.565Z",
- "conferido": "2026-12-22T19:00:16.565Z",
+ "atualizado": "2026-12-23T01:15:03.131Z",
+ "conferido": "2026-12-23T01:15:03.131Z",
  "desde": "2026-12-18",
- "visitantes": 91,
+ "visitantes": 98,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 88,
+   "n": 95,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 29
+     "n": 31
     },
     {
      "nome": "Sao Paulo",
-     "n": 18
+     "n": 22
     },
     {
      "nome": "Mato Grosso",
@@ -38,6 +38,10 @@
      "n": 3
     },
     {
+     "nome": "Bahia",
+     "n": 2
+    },
+    {
      "nome": "Ceara",
      "n": 2
     },
@@ -48,10 +52,6 @@
     {
      "nome": "Rio Grande do Sul",
      "n": 2
-    },
-    {
-     "nome": "Bahia",
-     "n": 1
     },
     {
      "nome": "Espirito Santo",
