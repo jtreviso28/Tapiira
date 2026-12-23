@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-23T13:09:06.803Z",
- "conferido": "2026-12-23T13:09:06.803Z",
+ "atualizado": "2026-12-23T19:00:13.175Z",
+ "conferido": "2026-12-23T19:00:13.175Z",
  "desde": "2026-12-18",
- "visitantes": 107,
+ "visitantes": 115,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 104,
+   "n": 112,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 33
+     "n": 35
     },
     {
      "nome": "Sao Paulo",
-     "n": 25
+     "n": 27
     },
     {
      "nome": "Mato Grosso",
@@ -27,7 +27,11 @@
     },
     {
      "nome": "Minas Gerais",
-     "n": 4
+     "n": 5
+    },
+    {
+     "nome": "Ceara",
+     "n": 3
     },
     {
      "nome": "Parana",
@@ -46,7 +50,7 @@
      "n": 2
     },
     {
-     "nome": "Ceara",
+     "nome": "Espirito Santo",
      "n": 2
     },
     {
@@ -62,15 +66,15 @@
      "n": 1
     },
     {
-     "nome": "Espirito Santo",
-     "n": 1
-    },
-    {
      "nome": "Para",
      "n": 1
     },
     {
      "nome": "Pernambuco",
+     "n": 1
+    },
+    {
+     "nome": "Sergipe",
      "n": 1
     }
    ]
