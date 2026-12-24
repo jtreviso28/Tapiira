@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-24T01:12:38.324Z",
- "conferido": "2026-12-24T01:12:38.324Z",
+ "atualizado": "2026-12-24T13:08:07.477Z",
+ "conferido": "2026-12-24T13:08:07.477Z",
  "desde": "2026-12-18",
- "visitantes": 117,
+ "visitantes": 119,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 114,
+   "n": 115,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 37
+     "n": 38
     },
     {
      "nome": "Sao Paulo",
@@ -99,6 +99,17 @@
    "nome": "Romania",
    "n": 1,
    "regioes": []
+  },
+  {
+   "cod": "SE",
+   "nome": "Sweden",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Norrbotten County",
+     "n": 1
+    }
+   ]
   }
  ]
 }
