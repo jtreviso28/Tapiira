@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-25T07:17:57.275Z",
- "conferido": "2026-12-25T07:17:57.275Z",
+ "atualizado": "2026-12-25T13:00:00.567Z",
+ "conferido": "2026-12-25T13:00:00.567Z",
  "desde": "2026-12-18",
- "visitantes": 135,
+ "visitantes": 141,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 123,
+   "n": 125,
    "regioes": [
     {
      "nome": "Santa Catarina",
@@ -15,7 +15,7 @@
     },
     {
      "nome": "Sao Paulo",
-     "n": 27
+     "n": 29
     },
     {
      "nome": "Mato Grosso",
@@ -95,6 +95,36 @@
    ]
   },
   {
+   "cod": "TW",
+   "nome": "Taiwan",
+   "n": 3,
+   "regioes": [
+    {
+     "nome": "New Taipei",
+     "n": 1
+    },
+    {
+     "nome": "Taipei City",
+     "n": 1
+    },
+    {
+     "nome": "Yunlin",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "US",
+   "nome": "United States",
+   "n": 2,
+   "regioes": [
+    {
+     "nome": "Michigan",
+     "n": 2
+    }
+   ]
+  },
+  {
    "cod": "GB",
    "nome": "United Kingdom",
    "n": 1,
@@ -151,17 +181,6 @@
    "regioes": [
     {
      "nome": "Norrbotten County",
-     "n": 1
-    }
-   ]
-  },
-  {
-   "cod": "TW",
-   "nome": "Taiwan",
-   "n": 1,
-   "regioes": [
-    {
-     "nome": "Taipei City",
      "n": 1
     }
    ]
