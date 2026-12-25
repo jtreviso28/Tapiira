@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-24T18:57:37.467Z",
- "conferido": "2026-12-24T18:57:37.467Z",
+ "atualizado": "2026-12-25T01:14:22.494Z",
+ "conferido": "2026-12-25T01:14:22.494Z",
  "desde": "2026-12-18",
- "visitantes": 120,
+ "visitantes": 129,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 116,
+   "n": 120,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 38
+     "n": 41
     },
     {
      "nome": "Sao Paulo",
@@ -30,11 +30,11 @@
      "n": 5
     },
     {
-     "nome": "Ceara",
-     "n": 3
+     "nome": "Espirito Santo",
+     "n": 4
     },
     {
-     "nome": "Espirito Santo",
+     "nome": "Ceara",
      "n": 3
     },
     {
@@ -82,14 +82,36 @@
   {
    "cod": "PT",
    "nome": "Portugal",
-   "n": 2,
+   "n": 4,
    "regioes": [
+    {
+     "nome": "Porto",
+     "n": 2
+    },
     {
      "nome": "District of Setúbal",
      "n": 1
-    },
+    }
+   ]
+  },
+  {
+   "cod": "GB",
+   "nome": "United Kingdom",
+   "n": 1,
+   "regioes": [
     {
-     "nome": "Porto",
+     "nome": "England",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "ID",
+   "nome": "Indonesia",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Jakarta",
      "n": 1
     }
    ]
@@ -107,6 +129,17 @@
    "regioes": [
     {
      "nome": "Norrbotten County",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "VN",
+   "nome": "Vietnam",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Hanoi",
      "n": 1
     }
    ]
