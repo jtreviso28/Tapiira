@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-25T13:00:00.567Z",
- "conferido": "2026-12-25T13:00:00.567Z",
+ "atualizado": "2026-12-25T18:55:14.548Z",
+ "conferido": "2026-12-25T18:55:14.548Z",
  "desde": "2026-12-18",
- "visitantes": 141,
+ "visitantes": 154,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 125,
+   "n": 131,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 43
+     "n": 45
     },
     {
      "nome": "Sao Paulo",
-     "n": 29
+     "n": 31
     },
     {
      "nome": "Mato Grosso",
@@ -28,6 +28,10 @@
     {
      "nome": "Minas Gerais",
      "n": 6
+    },
+    {
+     "nome": "Bahia",
+     "n": 4
     },
     {
      "nome": "Espirito Santo",
@@ -48,10 +52,6 @@
     {
      "nome": "Rio Grande do Sul",
      "n": 3
-    },
-    {
-     "nome": "Bahia",
-     "n": 2
     },
     {
      "nome": "Goias",
@@ -80,6 +80,29 @@
    ]
   },
   {
+   "cod": "TW",
+   "nome": "Taiwan",
+   "n": 6,
+   "regioes": [
+    {
+     "nome": "Taipei City",
+     "n": 3
+    },
+    {
+     "nome": "Kaohsiung",
+     "n": 1
+    },
+    {
+     "nome": "New Taipei",
+     "n": 1
+    },
+    {
+     "nome": "Yunlin",
+     "n": 1
+    }
+   ]
+  },
+  {
    "cod": "PT",
    "nome": "Portugal",
    "n": 4,
@@ -95,21 +118,19 @@
    ]
   },
   {
-   "cod": "TW",
-   "nome": "Taiwan",
-   "n": 3,
+   "cod": "MO",
+   "nome": "Macao",
+   "n": 2,
+   "regioes": []
+  },
+  {
+   "cod": "SE",
+   "nome": "Sweden",
+   "n": 2,
    "regioes": [
     {
-     "nome": "New Taipei",
-     "n": 1
-    },
-    {
-     "nome": "Taipei City",
-     "n": 1
-    },
-    {
-     "nome": "Yunlin",
-     "n": 1
+     "nome": "Norrbotten County",
+     "n": 2
     }
    ]
   },
@@ -175,23 +196,23 @@
    "regioes": []
   },
   {
-   "cod": "SE",
-   "nome": "Sweden",
-   "n": 1,
-   "regioes": [
-    {
-     "nome": "Norrbotten County",
-     "n": 1
-    }
-   ]
-  },
-  {
    "cod": "VN",
    "nome": "Vietnam",
    "n": 1,
    "regioes": [
     {
      "nome": "Hanoi",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "ZA",
+   "nome": "South Africa",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Western Cape",
      "n": 1
     }
    ]
