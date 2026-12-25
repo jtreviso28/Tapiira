@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-25T01:14:22.494Z",
- "conferido": "2026-12-25T01:14:22.494Z",
+ "atualizado": "2026-12-25T07:17:57.275Z",
+ "conferido": "2026-12-25T07:17:57.275Z",
  "desde": "2026-12-18",
- "visitantes": 129,
+ "visitantes": 135,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 120,
+   "n": 123,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 41
+     "n": 43
     },
     {
      "nome": "Sao Paulo",
@@ -27,7 +27,7 @@
     },
     {
      "nome": "Minas Gerais",
-     "n": 5
+     "n": 6
     },
     {
      "nome": "Espirito Santo",
@@ -117,6 +117,28 @@
    ]
   },
   {
+   "cod": "IN",
+   "nome": "India",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Maharashtra",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "MY",
+   "nome": "Malaysia",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Kuala Lumpur",
+     "n": 1
+    }
+   ]
+  },
+  {
    "cod": "RO",
    "nome": "Romania",
    "n": 1,
@@ -129,6 +151,17 @@
    "regioes": [
     {
      "nome": "Norrbotten County",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "cod": "TW",
+   "nome": "Taiwan",
+   "n": 1,
+   "regioes": [
+    {
+     "nome": "Taipei City",
      "n": 1
     }
    ]
