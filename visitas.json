@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-26T01:11:11.930Z",
- "conferido": "2026-12-26T01:11:11.930Z",
+ "atualizado": "2026-12-26T07:06:59.292Z",
+ "conferido": "2026-12-26T07:06:59.292Z",
  "desde": "2026-12-18",
- "visitantes": 155,
+ "visitantes": 157,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 132,
+   "n": 134,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 46
+     "n": 47
     },
     {
      "nome": "Sao Paulo",
-     "n": 31
+     "n": 32
     },
     {
      "nome": "Mato Grosso",
