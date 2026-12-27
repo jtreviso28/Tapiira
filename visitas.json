@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-27T01:11:23.163Z",
- "conferido": "2026-12-27T01:11:23.163Z",
+ "atualizado": "2026-12-27T07:03:51.879Z",
+ "conferido": "2026-12-27T07:03:51.879Z",
  "desde": "2026-12-18",
- "visitantes": 161,
+ "visitantes": 162,
  "paises": [
   {
    "cod": "BR",
@@ -118,6 +118,17 @@
    ]
   },
   {
+   "cod": "US",
+   "nome": "United States",
+   "n": 3,
+   "regioes": [
+    {
+     "nome": "Michigan",
+     "n": 3
+    }
+   ]
+  },
+  {
    "cod": "MO",
    "nome": "Macao",
    "n": 2,
@@ -130,17 +141,6 @@
    "regioes": [
     {
      "nome": "Norrbotten County",
-     "n": 2
-    }
-   ]
-  },
-  {
-   "cod": "US",
-   "nome": "United States",
-   "n": 2,
-   "regioes": [
-    {
-     "nome": "Michigan",
      "n": 2
     }
    ]
