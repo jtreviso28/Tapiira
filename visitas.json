@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-26T12:57:01.785Z",
- "conferido": "2026-12-26T12:57:01.785Z",
+ "atualizado": "2026-12-27T01:11:23.163Z",
+ "conferido": "2026-12-27T01:11:23.163Z",
  "desde": "2026-12-18",
- "visitantes": 158,
+ "visitantes": 161,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 135,
+   "n": 138,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 48
+     "n": 50
     },
     {
      "nome": "Sao Paulo",
@@ -38,11 +38,11 @@
      "n": 4
     },
     {
-     "nome": "Ceara",
-     "n": 3
+     "nome": "Parana",
+     "n": 4
     },
     {
-     "nome": "Parana",
+     "nome": "Ceara",
      "n": 3
     },
     {
