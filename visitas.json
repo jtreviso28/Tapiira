@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-27T07:03:51.879Z",
- "conferido": "2026-12-27T07:03:51.879Z",
+ "atualizado": "2026-12-27T12:58:41.405Z",
+ "conferido": "2026-12-27T12:58:41.405Z",
  "desde": "2026-12-18",
- "visitantes": 162,
+ "visitantes": 163,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 138,
+   "n": 139,
    "regioes": [
     {
      "nome": "Santa Catarina",
@@ -27,7 +27,7 @@
     },
     {
      "nome": "Minas Gerais",
-     "n": 6
+     "n": 7
     },
     {
      "nome": "Bahia",
