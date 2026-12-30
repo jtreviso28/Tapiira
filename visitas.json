@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-30T07:17:48.142Z",
- "conferido": "2026-12-30T07:17:48.142Z",
+ "atualizado": "2026-12-30T13:05:24.085Z",
+ "conferido": "2026-12-30T13:05:24.085Z",
  "desde": "2026-12-18",
- "visitantes": 168,
+ "visitantes": 171,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 144,
+   "n": 147,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 53
+     "n": 54
     },
     {
      "nome": "Sao Paulo",
@@ -30,11 +30,11 @@
      "n": 7
     },
     {
-     "nome": "Espirito Santo",
-     "n": 5
+     "nome": "Parana",
+     "n": 7
     },
     {
-     "nome": "Parana",
+     "nome": "Espirito Santo",
      "n": 5
     },
     {
