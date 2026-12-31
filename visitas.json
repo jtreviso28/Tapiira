@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-30T13:05:24.085Z",
- "conferido": "2026-12-30T13:05:24.085Z",
+ "atualizado": "2026-12-31T01:07:45.925Z",
+ "conferido": "2026-12-31T01:07:45.925Z",
  "desde": "2026-12-18",
- "visitantes": 171,
+ "visitantes": 172,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 147,
+   "n": 148,
    "regioes": [
     {
      "nome": "Santa Catarina",
@@ -63,6 +63,10 @@
     },
     {
      "nome": "Alagoas",
+     "n": 1
+    },
+    {
+     "nome": "Maranhao",
      "n": 1
     },
     {
