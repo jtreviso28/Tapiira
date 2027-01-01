@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-31T18:55:29.013Z",
- "conferido": "2026-12-31T18:55:29.013Z",
+ "atualizado": "2027-01-01T01:17:35.217Z",
+ "conferido": "2027-01-01T01:17:35.217Z",
  "desde": "2026-12-18",
- "visitantes": 173,
+ "visitantes": 174,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 149,
+   "n": 150,
    "regioes": [
     {
      "nome": "Santa Catarina",
-     "n": 55
+     "n": 56
     },
     {
      "nome": "Sao Paulo",
