@@ -1,13 +1,13 @@
 {
- "atualizado": "2027-01-01T01:17:35.217Z",
- "conferido": "2027-01-01T01:17:35.217Z",
+ "atualizado": "2027-01-02T01:07:51.391Z",
+ "conferido": "2027-01-02T01:07:51.391Z",
  "desde": "2026-12-18",
- "visitantes": 174,
+ "visitantes": 175,
  "paises": [
   {
    "cod": "BR",
    "nome": "Brazil",
-   "n": 150,
+   "n": 151,
    "regioes": [
     {
      "nome": "Santa Catarina",
@@ -22,15 +22,15 @@
      "n": 10
     },
     {
+     "nome": "Parana",
+     "n": 8
+    },
+    {
      "nome": "Rio de Janeiro",
      "n": 8
     },
     {
      "nome": "Minas Gerais",
-     "n": 7
-    },
-    {
-     "nome": "Parana",
      "n": 7
     },
     {
